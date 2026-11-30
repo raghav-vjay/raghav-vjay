@@ -16,7 +16,7 @@ I like working close to the hardware and measuring how fast my code really runs:
 
 #### Tools I use
 
-**Languages:** C · Java · SQL (PostgreSQL, PL/pgSQL) · RISC-V assembly · LaTeX
-**Tools:** Git · Linux · GCC · Logisim · QUCS · oscilloscopes and lab instruments
+- **Languages:** C · Java · SQL (PostgreSQL, PL/pgSQL) · RISC-V assembly · LaTeX
+- **Tools:** Git · Linux · GCC · Logisim · QUCS · oscilloscopes and lab instruments
 
 📫 [raghavv@kth.se](mailto:raghavv@kth.se)
