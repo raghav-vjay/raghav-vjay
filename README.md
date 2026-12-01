@@ -58,7 +58,6 @@ Abstract data types with interchangeable array and linked implementations, a fil
 - 🏆 Finished school as **Dux Scholar**, with the **top IGCSE ICT result in South Africa** and a 100 % average in AS Mathematics.
 - 📈 Into markets since school: two years in the **JSE Investment Challenge**, and I built my trading bot on top of that interest.
 - 🧑‍🏫 Volunteered as a **maths and physics tutor** at a children's home and a community centre (50+ hours).
-- 🃏 Won my school's talent show **twice in a row** doing card magic.
 - 🥾 **Duke of Edinburgh's / President's Award** (bronze).
 
 📫 **Reach me:** [raghavv@kth.se](mailto:raghavv@kth.se)
