@@ -8,7 +8,7 @@ I like knowing how things work all the way down. That's why my favourite project
 
 ---
 
-## 🛠️ Things I've built
+## 🛠️ Some of the things I've built
 
 ### [RISC-V Image Processing](https://github.com/raghav-vjay/riscv-image-processing)
 Photo filters running directly on a RISC-V soft-core CPU on an FPGA board, written in bare-metal C. Pick filters with the board's switches, chain as many as you like, and the board reports its own clock cycles and cache misses for every one.
