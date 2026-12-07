@@ -57,7 +57,7 @@ Abstract data types with interchangeable array and linked implementations, a fil
 ## Tools I use
 
 - **Languages:** C · Java · Python · SQL (PostgreSQL, PL/pgSQL) · RISC-V assembly · LaTeX
-- **Tools:** Git · Linux · GCC · Make · Logisim · QUCS · oscilloscopes and lab instruments
+- **Tools:** Linux · GCC · Logisim · QUCS · oscilloscopes and lab instruments
 
 ## A bit more about me
 
