@@ -27,6 +27,13 @@ Thirteen data structures and algorithms written from scratch and benchmarked to 
 
 `C` · `benchmarking` · `hash tables` · `heaps` · `graphs` · `Dijkstra`
 
+### [NSE Swing-Trading Bot](https://github.com/raghav-vjay/nse-swing-trading-bot)
+My first big project, from when I was 16–17. A Python bot that logs in to a Zerodha account by itself (including the two-factor code), scans the National Stock Exchange for an RSI momentum setup, places the buy, and protects every trade with an automatic stop-loss and profit target. It traded real money, and the README ends with an honest list of what I'd do differently today.
+
+<img src="images/trading-bot-strategy.png" width="620" alt="Illustration of the bot's entry, stop-loss and target rules">
+
+`Python` · `Kite Connect API` · `pandas` · `Selenium` · `TOTP 2FA` · `automation`
+
 ### [Electronics Labs](https://github.com/raghav-vjay/electronics-labs)
 Seven hardware labs: logic built from single transistors, a finite state machine, a counter driving a 7-segment display, and analog filters, each one calculated, simulated, built and measured.
 
@@ -44,7 +51,6 @@ Abstract data types with interchangeable array and linked implementations, a fil
 
 ### Coming soon
 - **Teaching-load planning database**: a PostgreSQL schema with a workload-limiting trigger and tuned analytical SQL, built in a team of three. Public once it's been graded.
-- **Algorithmic trading bot**: when I was 16, I taught myself Python and built a bot that placed real trades on India's National Stock Exchange through the Zerodha Kite API.
 
 ---
 
@@ -56,7 +62,7 @@ Abstract data types with interchangeable array and linked implementations, a fil
 ## 🌍 A bit more about me
 
 - 🏆 Finished school as **Dux Scholar**, with the **top IGCSE ICT result in South Africa** and a 100 % average in AS Mathematics.
-- 📈 Into markets since school: two years in the **JSE Investment Challenge**, and I built my trading bot on top of that interest.
+- 📈 Into markets since school: two years in the **JSE Investment Challenge**, and I later built a [trading bot](https://github.com/raghav-vjay/nse-swing-trading-bot) on top of that interest.
 - 🧑‍🏫 Volunteered as a **maths and physics tutor** at a children's home and a community centre (50+ hours).
 - 🥾 **Duke of Edinburgh's / President's Award** (bronze).
 
