@@ -1,14 +1,21 @@
 # Hi, I'm Raghav 👋
 
-I'm a second-year **Information and Communication Technology** student at **KTH Royal Institute of Technology** in Stockholm. I was born in India, grew up in South Africa, and moved to Sweden to study.
+I'm a second-year **Information and Communication Technology** student at **KTH Royal Institute of Technology** in Stockholm. I was born in India, grew up in South Africa and moved to Sweden for university.
 
-I like knowing how things work all the way down. That's why my favourite projects sit right next to the hardware: C code running on a bare RISC-V processor with no operating system, algorithms I time down to the nanosecond, circuits I build on a breadboard and then put under an oscilloscope.
+I'm most interested in software engineering, AI and finance. I got into programming through the stock market: as a teenager I taught myself Python and built a bot that traded on India's stock exchange. At KTH I've gone further down the stack, from data structures in C to databases and bare-metal code on a RISC-V processor, and I like checking with real measurements that things work the way the theory says.
 
-🔍 **I'm looking for a summer 2027 internship** in software engineering, embedded systems or data. If you're working on something like that, I'd love to hear from you: [raghavv@kth.se](mailto:raghavv@kth.se)
+**I'm looking for a summer 2027 internship** in software engineering, AI or finance. If you're working on something like that, I'd love to hear from you: [raghavv@kth.se](mailto:raghavv@kth.se)
 
 ---
 
-## 🛠️ Some of the things I've built
+## Some of the things I've built
+
+### [NSE Swing-Trading Bot](https://github.com/raghav-vjay/nse-swing-trading-bot)
+My first real project, built when I was 16–17. A Python bot that logs in to a Zerodha account by itself (including the two-factor code), scans the National Stock Exchange for an RSI momentum setup, places the buy, and protects every trade with an automatic stop-loss and profit target. It traded real money. The README also covers what I'd change if I built it again today.
+
+<img src="images/trading-bot-strategy.png" width="620" alt="Illustration of the bot's entry, stop-loss and target rules">
+
+`Python` · `Kite Connect API` · `pandas` · `Selenium` · `TOTP 2FA` · `automation`
 
 ### [RISC-V Image Processing](https://github.com/raghav-vjay/riscv-image-processing)
 Photo filters running directly on a RISC-V soft-core CPU on an FPGA board, written in bare-metal C. Pick filters with the board's switches, chain as many as you like, and the board reports its own clock cycles and cache misses for every one.
@@ -26,13 +33,6 @@ Thirteen data structures and algorithms written from scratch and benchmarked to 
 <img src="images/benchmarks.png" width="720" alt="Benchmark charts for search, sorting and shortest path">
 
 `C` · `benchmarking` · `hash tables` · `heaps` · `graphs` · `Dijkstra`
-
-### [NSE Swing-Trading Bot](https://github.com/raghav-vjay/nse-swing-trading-bot)
-My first big project, from when I was 16–17. A Python bot that logs in to a Zerodha account by itself (including the two-factor code), scans the National Stock Exchange for an RSI momentum setup, places the buy, and protects every trade with an automatic stop-loss and profit target. It traded real money, and the README ends with an honest list of what I'd do differently today.
-
-<img src="images/trading-bot-strategy.png" width="620" alt="Illustration of the bot's entry, stop-loss and target rules">
-
-`Python` · `Kite Connect API` · `pandas` · `Selenium` · `TOTP 2FA` · `automation`
 
 ### [Electronics Labs](https://github.com/raghav-vjay/electronics-labs)
 Seven hardware labs: logic built from single transistors, a finite state machine, a counter driving a 7-segment display, and analog filters, each one calculated, simulated, built and measured.
@@ -54,16 +54,16 @@ Abstract data types with interchangeable array and linked implementations, a fil
 
 ---
 
-## 🧰 Tools I use
+## Tools I use
 
 - **Languages:** C · Java · Python · SQL (PostgreSQL, PL/pgSQL) · RISC-V assembly · LaTeX
 - **Tools:** Git · Linux · GCC · Make · Logisim · QUCS · oscilloscopes and lab instruments
 
-## 🌍 A bit more about me
+## A bit more about me
 
-- 🏆 Finished school as **Dux Scholar**, with the **top IGCSE ICT result in South Africa** and a 100 % average in AS Mathematics.
-- 📈 Into markets since school: two years in the **JSE Investment Challenge**, and I later built a [trading bot](https://github.com/raghav-vjay/nse-swing-trading-bot) on top of that interest.
-- 🧑‍🏫 Volunteered as a **maths and physics tutor** at a children's home and a community centre (50+ hours).
-- 🥾 **Duke of Edinburgh's / President's Award** (bronze).
+- Finished school as **Dux Scholar**, with the **top IGCSE ICT result in South Africa** and a 100% average in AS Mathematics.
+- Into markets since school: two years in the **JSE Investment Challenge**, alongside the [trading bot](https://github.com/raghav-vjay/nse-swing-trading-bot).
+- Volunteered as a **maths and physics tutor** at a children's home and a community centre (50+ hours).
+- **Duke of Edinburgh's / President's Award** (Bronze).
 
-📫 **Reach me:** [raghavv@kth.se](mailto:raghavv@kth.se)
+**Reach me:** [raghavv@kth.se](mailto:raghavv@kth.se)
