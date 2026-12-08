@@ -1,10 +1,10 @@
 # Hi, I'm Raghav
 
-I'm a second-year Information and Communication Technology student at KTH Royal Institute of Technology in Stockholm. I was born in India, grew up in South Africa and moved to Sweden for university.
+I'm a second-year Information and Communication Technology student at KTH Royal Institute of Technology in Stockholm. Born in India and raised in South Africa, I moved to Sweden for university.
 
-I'm most interested in software engineering, AI and finance. I got into programming through the stock market: before university I learned Python and built a bot that traded on India's stock exchange by itself. At KTH I've gone deeper, from data structures in C to databases and C code running on a RISC-V processor with no operating system. I also like to check with real measurements that things work the way the theory says.
+Software engineering, AI and finance interest me most. The stock market is what got me into programming: before university I learned Python and built a bot that traded on India's stock exchange by itself. At KTH I've gone deeper, from data structures in C to databases and C code running on a RISC-V processor with no operating system. I also like to check with real measurements that things work the way the theory says.
 
-I'm looking for a summer 2027 internship in software engineering, AI or finance. Feel free to get in touch: [raghavv@kth.se](mailto:raghavv@kth.se)
+I'm looking for a summer 2027 internship in any of those three areas. Feel free to get in touch: [raghavv@kth.se](mailto:raghavv@kth.se)
 
 ## Some of the things I've built
 
