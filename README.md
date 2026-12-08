@@ -1,17 +1,15 @@
-# Hi, I'm Raghav 👋
+# Hi, I'm Raghav
 
-I'm a second-year **Information and Communication Technology** student at **KTH Royal Institute of Technology** in Stockholm. I was born in India, grew up in South Africa and moved to Sweden for university.
+I'm a second-year Information and Communication Technology student at KTH Royal Institute of Technology in Stockholm. I was born in India, grew up in South Africa and moved to Sweden for university.
 
 I'm most interested in software engineering, AI and finance. I got into programming through the stock market: before university I learned Python and built a bot that traded on India's stock exchange by itself. At KTH I've gone deeper, from data structures in C to databases and C code running on a RISC-V processor with no operating system. I also like to check with real measurements that things work the way the theory says.
 
-**I'm looking for a summer 2027 internship** in software engineering, AI or finance. Feel free to get in touch: [raghavv@kth.se](mailto:raghavv@kth.se)
-
----
+I'm looking for a summer 2027 internship in software engineering, AI or finance. Feel free to get in touch: [raghavv@kth.se](mailto:raghavv@kth.se)
 
 ## Some of the things I've built
 
 ### [NSE Swing-Trading Bot](https://github.com/raghav-vjay/nse-swing-trading-bot)
-My first real project, built in 2023–2024 before university. A Python bot that runs a swing-trading strategy on its own: it logs in to a Zerodha account (including the two-factor code), scans the National Stock Exchange for an RSI momentum setup, places the buy, and protects every trade with a stop-loss and profit target. It traded real money. The README also covers what I'd change if I built it again today.
+My first real project, built in 2023–2024 before university. A Python bot that runs a swing-trading strategy on its own: it logs in to a Zerodha account (including the two-factor code), scans the National Stock Exchange for an RSI momentum setup, places the buy, and protects every trade with a stop-loss and profit target. It traded with real money, and its README covers what I'd change if I built it again today.
 
 <img src="images/trading-bot-strategy.png" width="620" alt="Illustration of the bot's entry, stop-loss and target rules">
 
@@ -28,7 +26,7 @@ Image filters written in C that run directly on a RISC-V processor on an FPGA bo
 `C` · `RISC-V` · `bare metal` · `memory-mapped I/O` · `performance counters` · built with [@Ighorreis97](https://github.com/Ighorreis97)
 
 ### [Algorithms & Data Structures in C](https://github.com/raghav-vjay/c-algorithms-benchmarks)
-Thirteen data structures and algorithms written from scratch and benchmarked to check the theory against real measurements. It ends with a route planner that finds the shortest path between two cities on the European rail network, where Dijkstra's algorithm finds Malmö → Kiruna about **25,000× faster** than my first depth-first search.
+Thirteen data structures and algorithms written from scratch and benchmarked to check the theory against real measurements. The last one is a route planner for the European rail network. With Dijkstra's algorithm it finds the shortest path from Malmö to Kiruna about 25,000× faster than my first depth-first search did.
 
 <img src="images/benchmarks.png" width="720" alt="Benchmark charts for search, sorting and shortest path">
 
@@ -50,9 +48,7 @@ Abstract data types with interchangeable array and linked implementations, a fil
 `Java` · `interfaces` · `file I/O` · `exceptions`
 
 ### Coming soon
-- **Teaching-load planning database**: a PostgreSQL database for planning university courses and teaching hours, which I'm building in a team of three. It will be public once the course is finished.
-
----
+- Teaching-load planning database: a PostgreSQL database for planning university courses and teaching hours, which I'm building in a team of three. It will be public once the course is finished.
 
 ## Tools I use
 
@@ -62,9 +58,7 @@ Abstract data types with interchangeable array and linked implementations, a fil
 
 ## A bit more about me
 
-- Finished school in South Africa as **Dux Scholar**. Earlier, in Grade 10, I had the **top IGCSE ICT result in the country**, and I received the Exceptional Achievement Award for a 100% average in AS Mathematics.
-- Interested in markets since school: two years in the **JSE Investment Challenge**, alongside the [trading bot](https://github.com/raghav-vjay/nse-swing-trading-bot).
-- Volunteered as a **maths and physics tutor** at a children's home and a community centre near Johannesburg (50+ hours).
-- **Duke of Edinburgh's / President's Award** (Bronze).
-
-**Reach me:** [raghavv@kth.se](mailto:raghavv@kth.se)
+- Finished school in South Africa as Dux Scholar. Earlier, in Grade 10, I had the top IGCSE ICT result in the country, and I received the Exceptional Achievement Award for a 100% average in AS Mathematics.
+- Interested in markets since school: two years in the JSE Investment Challenge, alongside the [trading bot](https://github.com/raghav-vjay/nse-swing-trading-bot).
+- Volunteered as a maths and physics tutor at a children's home and a community centre near Johannesburg (50+ hours).
+- Duke of Edinburgh's / President's Award (Bronze).
