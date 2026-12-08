@@ -2,7 +2,7 @@
 
 I'm a second-year **Information and Communication Technology** student at **KTH Royal Institute of Technology** in Stockholm. I was born in India, grew up in South Africa and moved to Sweden for university.
 
-I'm most interested in software engineering, AI and finance, and I enjoy using technology to solve real problems. I got into programming through the stock market: before university I self-studied Python and built a bot that fully automated a trading strategy on India's stock exchange. At KTH I've gone deeper, from data structures in C to databases and C code running on a RISC-V processor with no operating system. I also like to check with real measurements that things work the way the theory says.
+I'm most interested in software engineering, AI and finance. I got into programming through the stock market: before university I learned Python and built a bot that traded on India's stock exchange by itself. At KTH I've gone deeper, from data structures in C to databases and C code running on a RISC-V processor with no operating system. I also like to check with real measurements that things work the way the theory says.
 
 **I'm looking for a summer 2027 internship** in software engineering, AI or finance. Feel free to get in touch: [raghavv@kth.se](mailto:raghavv@kth.se)
 
@@ -11,7 +11,7 @@ I'm most interested in software engineering, AI and finance, and I enjoy using t
 ## Some of the things I've built
 
 ### [NSE Swing-Trading Bot](https://github.com/raghav-vjay/nse-swing-trading-bot)
-My first real project, built in 2023–2024 before university. A Python bot that fully automates a swing-trading strategy: it logs in to a Zerodha account (including the two-factor code), scans the National Stock Exchange for an RSI momentum setup, places the buy, and protects every trade with a stop-loss and profit target. It traded real money. The README also covers what I'd change if I built it again today.
+My first real project, built in 2023–2024 before university. A Python bot that runs a swing-trading strategy on its own: it logs in to a Zerodha account (including the two-factor code), scans the National Stock Exchange for an RSI momentum setup, places the buy, and protects every trade with a stop-loss and profit target. It traded real money. The README also covers what I'd change if I built it again today.
 
 <img src="images/trading-bot-strategy.png" width="620" alt="Illustration of the bot's entry, stop-loss and target rules">
 
@@ -64,7 +64,7 @@ Abstract data types with interchangeable array and linked implementations, a fil
 
 - Finished school in South Africa as **Dux Scholar**. Earlier, in Grade 10, I had the **top IGCSE ICT result in the country**, and I received the Exceptional Achievement Award for a 100% average in AS Mathematics.
 - Interested in markets since school: two years in the **JSE Investment Challenge**, alongside the [trading bot](https://github.com/raghav-vjay/nse-swing-trading-bot).
-- Volunteered as a **maths and physics tutor** at a children's home and a community centre near Johannesburg (50+ hours), using analogies and group problem-solving to rebuild students' fundamentals.
+- Volunteered as a **maths and physics tutor** at a children's home and a community centre near Johannesburg (50+ hours).
 - **Duke of Edinburgh's / President's Award** (Bronze).
 
 **Reach me:** [raghavv@kth.se](mailto:raghavv@kth.se)
