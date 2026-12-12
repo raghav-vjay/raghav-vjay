@@ -48,12 +48,12 @@ Abstract data types with interchangeable array and linked implementations, a fil
 `Java` · `interfaces` · `file I/O` · `exceptions`
 
 ### Coming soon
-- Teaching-load planning database: a PostgreSQL database for planning university courses and teaching hours, which I'm building in a team of three. It will be public once the course is finished.
+- Teaching-load planning database: a PostgreSQL database for planning university courses and teaching hours, with a Java program that reads and updates it through JDBC. I built it in a team of three, and the repo will be public once the course is graded.
 
 ## Tools I use
 
 - **Languages:** C · Python · Java · SQL · RISC-V assembly
-- **Databases:** PostgreSQL · PL/pgSQL
+- **Databases:** PostgreSQL · PL/pgSQL · JDBC
 - **Tools:** Linux · GCC · LaTeX · Logisim · QUCS · oscilloscopes
 
 ## A bit more about me
