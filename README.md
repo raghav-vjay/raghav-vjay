@@ -64,5 +64,5 @@ Abstract data types with interchangeable array and linked implementations, a fil
 
 - Finished school in South Africa as Dux Scholar. Earlier, in Grade 10, I had the top IGCSE ICT result in the country, and I received the Exceptional Achievement Award for a 100% average in AS Mathematics in school exams.
 - Interested in markets since school: two years in the JSE Investment Challenge, alongside the [trading bot](https://github.com/raghav-vjay/nse-swing-trading-bot).
-- Volunteered as a maths and physics tutor at a children's home and a community centre near Johannesburg (50+ hours).
+- Volunteered as a maths and physics tutor at a children's home and a community centre near Johannesburg every Friday in 2023 and 2024 (100+ hours).
 - Duke of Edinburgh's / President's Award (Bronze).
