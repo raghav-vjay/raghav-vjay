@@ -25,6 +25,13 @@ Image filters written in C that run directly on a RISC-V processor on an FPGA bo
 
 `C` · `RISC-V` · `bare metal` · `memory-mapped I/O` · `performance counters` · built with [@Ighorreis97](https://github.com/Ighorreis97)
 
+### [Teaching-Load Planning Database](https://github.com/raghav-vjay/teaching-load-database)
+A PostgreSQL database for planning university courses and sharing out teaching hours, built in a team of three. Triggers stop any teacher from getting more than four courses in a period and keep exam and admin hours up to date, and the SQL reports were tuned on 1.3 million generated rows. A Java program on top uses JDBC to work out teaching costs and allocate teachers, with transactions and row locking.
+
+<img src="images/teaching-load-er.png" width="620" alt="ER diagram of the teaching-load database">
+
+`PostgreSQL` · `PL/pgSQL` · `Java` · `JDBC` · `transactions` · `query optimisation` · built with [@Ighorreis97](https://github.com/Ighorreis97)
+
 ### [Algorithms & Data Structures in C](https://github.com/raghav-vjay/c-algorithms-benchmarks)
 Thirteen data structures and algorithms written from scratch and benchmarked to check the theory against real measurements. The last one is a route planner for the European rail network. With Dijkstra's algorithm it finds the shortest path from Malmö to Kiruna about 25,000× faster than my first depth-first search did.
 
@@ -46,9 +53,6 @@ Seven hardware labs: logic gates built from single transistors, a finite state m
 Abstract data types with interchangeable array and linked implementations, a file-backed thesaurus, and a before-and-after refactoring exercise.
 
 `Java` · `interfaces` · `file I/O` · `exceptions`
-
-### Coming soon
-- Teaching-load planning database: a PostgreSQL database for planning university courses and teaching hours, with a Java program that reads and updates it through JDBC. I built it in a team of three, and the repo will be public once the course is graded.
 
 ## Tools I use
 
