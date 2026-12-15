@@ -9,7 +9,7 @@ I'm looking for a summer 2027 internship in any of those three areas. Feel free 
 ## Some of the things I've built
 
 ### [NSE Swing-Trading Bot](https://github.com/raghav-vjay/nse-swing-trading-bot)
-My first real project, built in 2023–2024 before university. A Python bot that runs a swing-trading strategy on its own: it logs in to a Zerodha account (including the two-factor code), scans the National Stock Exchange for an RSI momentum setup, places the buy, and protects every trade with a stop-loss and profit target. It traded with real money, and its README covers what I'd change if I built it again today.
+My first real project, built in autumn 2023 before university. A Python bot that runs a swing-trading strategy on its own: it logs in to a Zerodha account (including the two-factor code), scans the National Stock Exchange for an RSI momentum setup, places the buy, and protects every trade with a stop-loss and profit target. It traded with real money, and its README covers what I'd change if I built it again today.
 
 <img src="images/trading-bot-strategy.png" width="620" alt="Illustration of the bot's entry, stop-loss and target rules">
 
